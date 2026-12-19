@@ -1,0 +1,12 @@
+{
+  "description": "Release gate for the shopper checkout journey. A step passes when its p95 latency and its business error rate are both within target.",
+  "max_error_rate_pct": 1.0,
+  "p95_ms": {
+    "01 Login": 300,
+    "02 Browse catalogue": 250,
+    "03 Browse category": 250,
+    "04 Add to cart": 200,
+    "05 Checkout": 1000,
+    "06 Order status": 200
+  }
+}
