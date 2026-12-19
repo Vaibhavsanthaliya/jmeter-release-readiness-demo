@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 376" width="760" height="376" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" role="img"><title>p95 latency per journey step, before and after remediation</title><rect width="100%" height="100%" fill="#ffffff"/>
+<text x="170.0" y="22.0" font-size="15" fill="#1f2933" text-anchor="start" font-weight="600">p95 latency per journey step (ms)</text>
+<rect x="170" y="30" width="12" height="12" rx="2" fill="#d95f02"/>
+<text x="187.0" y="40.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="400">Before</text>
+<rect x="242" y="30" width="12" height="12" rx="2" fill="#1b9e77"/>
+<text x="259.0" y="40.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="400">After</text>
+<line x1="313" y1="28" x2="313" y2="42" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="321.0" y="40.0" font-size="12" fill="#1f2933" text-anchor="start" font-weight="400">SLA target</text>
+<line x1="170.0" y1="52" x2="170.0" y2="340" stroke="#d9dee3"/>
+<text x="170.0" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">0</text>
+<line x1="261.7" y1="52" x2="261.7" y2="340" stroke="#d9dee3"/>
+<text x="261.7" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">200</text>
+<line x1="353.3" y1="52" x2="353.3" y2="340" stroke="#d9dee3"/>
+<text x="353.3" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">400</text>
+<line x1="445.0" y1="52" x2="445.0" y2="340" stroke="#d9dee3"/>
+<text x="445.0" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">600</text>
+<line x1="536.7" y1="52" x2="536.7" y2="340" stroke="#d9dee3"/>
+<text x="536.7" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">800</text>
+<line x1="628.3" y1="52" x2="628.3" y2="340" stroke="#d9dee3"/>
+<text x="628.3" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">1000</text>
+<line x1="720.0" y1="52" x2="720.0" y2="340" stroke="#d9dee3"/>
+<text x="720.0" y="356.0" font-size="11" fill="#616e7c" text-anchor="middle" font-weight="400">1200</text>
+<text x="160.0" y="74.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">01 Login</text>
+<rect x="170" y="56" width="45.8" height="14" rx="2" fill="#d95f02"/>
+<text x="220.8" y="67.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">100</text>
+<rect x="170" y="72" width="5.0" height="14" rx="2" fill="#1b9e77"/>
+<text x="180.0" y="83.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">11</text>
+<line x1="307.5" y1="53" x2="307.5" y2="89" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="160.0" y="120.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">02 Browse catalogue</text>
+<rect x="170" y="102" width="128.8" height="14" rx="2" fill="#d95f02"/>
+<text x="303.8" y="113.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">281</text>
+<rect x="170" y="118" width="4.6" height="14" rx="2" fill="#1b9e77"/>
+<text x="179.6" y="129.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">10</text>
+<line x1="284.6" y1="99" x2="284.6" y2="135" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="160.0" y="166.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">03 Browse category</text>
+<rect x="170" y="148" width="66.0" height="14" rx="2" fill="#d95f02"/>
+<text x="241.0" y="159.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">144</text>
+<rect x="170" y="164" width="4.1" height="14" rx="2" fill="#1b9e77"/>
+<text x="179.1" y="175.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">9</text>
+<line x1="284.6" y1="145" x2="284.6" y2="181" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="160.0" y="212.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">04 Add to cart</text>
+<rect x="170" y="194" width="45.8" height="14" rx="2" fill="#d95f02"/>
+<text x="220.8" y="205.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">100</text>
+<rect x="170" y="210" width="4.6" height="14" rx="2" fill="#1b9e77"/>
+<text x="179.6" y="221.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">10</text>
+<line x1="261.7" y1="191" x2="261.7" y2="227" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="160.0" y="258.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">05 Checkout</text>
+<rect x="170" y="240" width="495.9" height="14" rx="2" fill="#d95f02"/>
+<text x="670.9" y="251.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">1082</text>
+<rect x="170" y="256" width="303.4" height="14" rx="2" fill="#1b9e77"/>
+<text x="478.4" y="267.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">662</text>
+<line x1="628.3" y1="237" x2="628.3" y2="273" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+<text x="160.0" y="304.0" font-size="12" fill="#1f2933" text-anchor="end" font-weight="400">06 Order status</text>
+<rect x="170" y="286" width="48.1" height="14" rx="2" fill="#d95f02"/>
+<text x="223.1" y="297.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">105</text>
+<rect x="170" y="302" width="4.6" height="14" rx="2" fill="#1b9e77"/>
+<text x="179.6" y="313.0" font-size="11" fill="#1f2933" text-anchor="start" font-weight="400">10</text>
+<line x1="261.7" y1="283" x2="261.7" y2="319" stroke="#1f2933" stroke-width="2" stroke-dasharray="3 2"/>
+</svg>

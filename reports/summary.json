@@ -1,0 +1,428 @@
+{
+  "run": {
+    "date": "2026-12-19",
+    "jmeter": "5.6.3",
+    "python": "3.9.6",
+    "os": "Darwin arm64",
+    "cpus": 10,
+    "quick": false,
+    "naive": {
+      "threads": 25,
+      "duration_s": 60
+    },
+    "realistic": {
+      "threads": 200,
+      "rampup_s": 30,
+      "duration_s": 180,
+      "journeys_per_min": 540
+    }
+  },
+  "sla": {
+    "description": "Release gate for the shopper checkout journey. A step passes when its p95 latency and its business error rate are both within target.",
+    "max_error_rate_pct": 1.0,
+    "p95_ms": {
+      "01 Login": 300,
+      "02 Browse catalogue": 250,
+      "03 Browse category": 250,
+      "04 Add to cart": 200,
+      "05 Checkout": 1000,
+      "06 Order status": 200
+    }
+  },
+  "before": {
+    "naive": {
+      "overall": {
+        "samples": 3462,
+        "errors": 0,
+        "error_pct": 0.0,
+        "avg_ms": 432,
+        "p50_ms": 332,
+        "p90_ms": 1004,
+        "p95_ms": 1278,
+        "p99_ms": 1524,
+        "max_ms": 1798,
+        "duration_s": 60.9,
+        "throughput_rps": 56.8,
+        "status_codes": {
+          "200": 3462
+        }
+      },
+      "steps": {
+        "GET /api/products": {
+          "samples": 1157,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 323,
+          "p50_ms": 312,
+          "p90_ms": 482,
+          "p95_ms": 530,
+          "p99_ms": 589,
+          "max_ms": 690
+        },
+        "POST /api/cart/items": {
+          "samples": 1153,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 159,
+          "p50_ms": 158,
+          "p90_ms": 337,
+          "p95_ms": 382,
+          "p99_ms": 418,
+          "max_ms": 534
+        },
+        "POST /api/orders": {
+          "samples": 1152,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 814,
+          "p50_ms": 707,
+          "p90_ms": 1372,
+          "p95_ms": 1489,
+          "p99_ms": 1611,
+          "max_ms": 1798
+        }
+      },
+      "server": {
+        "orders_attempted": 1152,
+        "orders_confirmed": 469,
+        "orders_failed": 683,
+        "order_failure_pct": 59.3,
+        "orders_per_min": 462.1,
+        "failed_responses_total": 683,
+        "failure_reasons": {
+          "PAYMENT_GATEWAY_UNAVAILABLE": 634,
+          "CART_EMPTY": 49
+        },
+        "db_queries_per_listing": 31.0
+      }
+    },
+    "realistic": {
+      "overall": {
+        "samples": 10708,
+        "errors": 283,
+        "error_pct": 2.64,
+        "avg_ms": 158,
+        "p50_ms": 41,
+        "p90_ms": 576,
+        "p95_ms": 858,
+        "p99_ms": 1053,
+        "max_ms": 1285,
+        "duration_s": 180.4,
+        "throughput_rps": 59.4,
+        "status_codes": {
+          "200": 10708
+        }
+      },
+      "steps": {
+        "01 Login": {
+          "samples": 1622,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 22,
+          "p50_ms": 9,
+          "p90_ms": 57,
+          "p95_ms": 100,
+          "p99_ms": 194,
+          "max_ms": 268
+        },
+        "02 Browse catalogue": {
+          "samples": 1601,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 202,
+          "p50_ms": 190,
+          "p90_ms": 242,
+          "p95_ms": 281,
+          "p99_ms": 343,
+          "max_ms": 450
+        },
+        "03 Browse category": {
+          "samples": 1585,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 59,
+          "p50_ms": 44,
+          "p90_ms": 103,
+          "p95_ms": 144,
+          "p99_ms": 239,
+          "max_ms": 305
+        },
+        "04 Add to cart": {
+          "samples": 3124,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 21,
+          "p50_ms": 8,
+          "p90_ms": 59,
+          "p95_ms": 100,
+          "p99_ms": 188,
+          "max_ms": 259
+        },
+        "05 Checkout": {
+          "samples": 1539,
+          "errors": 283,
+          "error_pct": 18.39,
+          "avg_ms": 745,
+          "p50_ms": 744,
+          "p90_ms": 1020,
+          "p95_ms": 1082,
+          "p99_ms": 1156,
+          "max_ms": 1285
+        },
+        "06 Order status": {
+          "samples": 1237,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 22,
+          "p50_ms": 8,
+          "p90_ms": 69,
+          "p95_ms": 105,
+          "p99_ms": 188,
+          "max_ms": 257
+        }
+      },
+      "server": {
+        "orders_attempted": 1539,
+        "orders_confirmed": 1256,
+        "orders_failed": 283,
+        "order_failure_pct": 18.4,
+        "orders_per_min": 417.7,
+        "failed_responses_total": 283,
+        "failure_reasons": {
+          "PAYMENT_GATEWAY_UNAVAILABLE": 283
+        },
+        "db_queries_per_listing": 31.0
+      },
+      "sla": {
+        "01 Login": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "02 Browse catalogue": {
+          "p95_ok": false,
+          "err_ok": true,
+          "pass": false
+        },
+        "03 Browse category": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "04 Add to cart": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "05 Checkout": {
+          "p95_ok": false,
+          "err_ok": false,
+          "pass": false
+        },
+        "06 Order status": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        }
+      },
+      "sla_pass": false
+    }
+  },
+  "after": {
+    "naive": {
+      "overall": {
+        "samples": 6258,
+        "errors": 180,
+        "error_pct": 2.88,
+        "avg_ms": 239,
+        "p50_ms": 8,
+        "p90_ms": 825,
+        "p95_ms": 877,
+        "p99_ms": 964,
+        "max_ms": 1040,
+        "duration_s": 60.8,
+        "throughput_rps": 102.9,
+        "status_codes": {
+          "200": 6078,
+          "409": 180
+        }
+      },
+      "steps": {
+        "GET /api/products": {
+          "samples": 2086,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 8,
+          "p50_ms": 7,
+          "p90_ms": 9,
+          "p95_ms": 10,
+          "p99_ms": 14,
+          "max_ms": 20
+        },
+        "POST /api/cart/items": {
+          "samples": 2086,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 7,
+          "p50_ms": 7,
+          "p90_ms": 9,
+          "p95_ms": 10,
+          "p99_ms": 13,
+          "max_ms": 21
+        },
+        "POST /api/orders": {
+          "samples": 2086,
+          "errors": 180,
+          "error_pct": 8.63,
+          "avg_ms": 702,
+          "p50_ms": 753,
+          "p90_ms": 906,
+          "p95_ms": 942,
+          "p99_ms": 992,
+          "max_ms": 1040
+        }
+      },
+      "server": {
+        "orders_attempted": 2086,
+        "orders_confirmed": 1906,
+        "orders_failed": 180,
+        "order_failure_pct": 8.6,
+        "orders_per_min": 1880.9,
+        "failed_responses_total": 180,
+        "failure_reasons": {
+          "CART_EMPTY": 180
+        },
+        "db_queries_per_listing": 1.0
+      }
+    },
+    "realistic": {
+      "overall": {
+        "samples": 10980,
+        "errors": 0,
+        "error_pct": 0.0,
+        "avg_ms": 80,
+        "p50_ms": 8,
+        "p90_ms": 460,
+        "p95_ms": 570,
+        "p99_ms": 656,
+        "max_ms": 679,
+        "duration_s": 180.4,
+        "throughput_rps": 60.9,
+        "status_codes": {
+          "200": 10980
+        }
+      },
+      "steps": {
+        "01 Login": {
+          "samples": 1622,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 8,
+          "p50_ms": 8,
+          "p90_ms": 10,
+          "p95_ms": 11,
+          "p99_ms": 13,
+          "max_ms": 18
+        },
+        "02 Browse catalogue": {
+          "samples": 1605,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 8,
+          "p50_ms": 8,
+          "p90_ms": 9,
+          "p95_ms": 10,
+          "p99_ms": 13,
+          "max_ms": 16
+        },
+        "03 Browse category": {
+          "samples": 1583,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 7,
+          "p50_ms": 7,
+          "p90_ms": 9,
+          "p95_ms": 9,
+          "p99_ms": 12,
+          "max_ms": 18
+        },
+        "04 Add to cart": {
+          "samples": 3117,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 7,
+          "p50_ms": 7,
+          "p90_ms": 9,
+          "p95_ms": 10,
+          "p99_ms": 12,
+          "max_ms": 19
+        },
+        "05 Checkout": {
+          "samples": 1536,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 525,
+          "p50_ms": 528,
+          "p90_ms": 646,
+          "p95_ms": 662,
+          "p99_ms": 672,
+          "max_ms": 679
+        },
+        "06 Order status": {
+          "samples": 1517,
+          "errors": 0,
+          "error_pct": 0.0,
+          "avg_ms": 7,
+          "p50_ms": 7,
+          "p90_ms": 9,
+          "p95_ms": 10,
+          "p99_ms": 12,
+          "max_ms": 20
+        }
+      },
+      "server": {
+        "orders_attempted": 1536,
+        "orders_confirmed": 1536,
+        "orders_failed": 0,
+        "order_failure_pct": 0.0,
+        "orders_per_min": 510.9,
+        "failed_responses_total": 0,
+        "failure_reasons": {},
+        "db_queries_per_listing": 1.0
+      },
+      "sla": {
+        "01 Login": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "02 Browse catalogue": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "03 Browse category": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "04 Add to cart": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "05 Checkout": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        },
+        "06 Order status": {
+          "p95_ok": true,
+          "err_ok": true,
+          "pass": true
+        }
+      },
+      "sla_pass": true
+    }
+  }
+}
